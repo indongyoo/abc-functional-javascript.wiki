@@ -1,1 +1,0 @@
-<https://github.com/marpple/abc-functional-javascript/wiki/>
