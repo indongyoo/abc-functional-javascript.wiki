@@ -1,6 +1,6 @@
 ### 이전에 읽으면 좋은 글
- - [함수형 자바스크립트의 실용성 1](https://github.com/marpple/abc-functional-javascript/blob/master/docs/%ED%95%A8%EC%88%98%ED%98%95%20%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98%20%EC%8B%A4%EC%9A%A9%EC%84%B1%201.md)
- - [함수형 자바스크립트의 실용성 2](https://github.com/marpple/abc-functional-javascript/blob/master/docs/%ED%95%A8%EC%88%98%ED%98%95%20%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98%20%EC%8B%A4%EC%9A%A9%EC%84%B1%202.md)
+ - [함수형 자바스크립트의 실용성 1](https://github.com/marpple/abc-functional-javascript/wiki/%ED%95%A8%EC%88%98%ED%98%95-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98-%EC%8B%A4%EC%9A%A9%EC%84%B1-1)
+ - [함수형 자바스크립트의 실용성 2](https://github.com/marpple/abc-functional-javascript/wiki/%ED%95%A8%EC%88%98%ED%98%95-%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EC%9D%98-%EC%8B%A4%EC%9A%A9%EC%84%B1-2)
 
 ### Underscorejs 소개
 
