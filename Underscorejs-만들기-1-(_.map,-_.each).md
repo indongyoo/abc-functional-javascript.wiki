@@ -131,8 +131,8 @@ Underscorejs를 보면 `try catch`가 단 한번 나온다. 심지어 그 `try c
       for (var i = 0, len = list.length; i < len; i++)
         new_list.push(iteratee(list[i], i, list));
     else
-      for (var key in list)
-        if (list.hasOwnProperty(key)) new_list.push(iteratee(list[key], key, list));
+      for (var key in list) if (list.hasOwnProperty(key))
+        new_list.push(iteratee(list[key], key, list));
     return new_list;
   };
 
@@ -160,8 +160,8 @@ Underscorejs를 보면 `try catch`가 단 한번 나온다. 심지어 그 `try c
       for (var i = 0, len = list.length; i < len; i++)
         new_list.push(iteratee(list[i], i, list));
     else
-      for (var key in list)
-        if (list.hasOwnProperty(key)) new_list.push(iteratee(list[key], key, list));
+      for (var key in list) if (list.hasOwnProperty(key))
+        new_list.push(iteratee(list[key], key, list));
     return new_list;
   };
 
