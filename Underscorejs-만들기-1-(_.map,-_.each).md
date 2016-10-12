@@ -4,9 +4,7 @@
 
 ### Underscorejs 소개
 
-Underscorejs는 작고 놀라운 함수형 자바스크립트 라이브러리다. 나는 Underscorejs의 내부 코드와 마이클 포거스의 함수형 자바스크립트라는 책을 통해 많은 것을 배웠다. 이 글에서는 Underscorejs 주요 함수들을 구현하고 그 함수를 사용할 유용한 상황을 만나면서 그 속에 담긴 컨셉과 함수형 자바스크립트의 매력을 찾아보고자 한다.
-
-우선 왜 Underscorejs 일까. `_`를 네임스페이스로 가진다. javascript에서 `$`와 `_`는 에러 없이 사용 가능한 단 두 개의 특수 문자인데 jQuery와 Underscorejs가 모두 차지했다. 그래도 jQuery는 `$`를 Underscorejs는 `_`를 가질 자격이 충분하다고 생각한다. 두 라이브러리는 분명 특별하다.
+Underscorejs는 작고 놀라운 함수형 자바스크립트 라이브러리다. Underscorejs의 주요 함수들을 구현하고 사용해보면서 그 속에 담긴 컨셉과 함수형 자바스크립트의 매력을 찾아보자.
 
 ### _.map, _.each
 
